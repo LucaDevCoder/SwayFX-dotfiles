@@ -1,0 +1,6 @@
+
+@theme "catppuccin-default.rasi"
+
+* {
+	font: "JetBrains Mono 14";
+}
