@@ -1,0 +1,56 @@
+{
+    "editor.fontFamily": "JetBrains Mono, monospace",
+    "editor.fontSize": 18,
+    "terminal.integrated.profiles.windows": {
+        "PowerShell": {
+            "source": "PowerShell",
+            "icon": "terminal-powershell"
+        },
+        "Command Prompt": {
+            "path": "C:\\Windows\\System32\\cmd.exe",
+            "args": []
+        },
+        "Git Bash": {
+            "source": "Git Bash",
+            "icon": "terminal-git-bash"
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "Command Prompt",
+    "update.showReleaseNotes": false,
+    "workbench.startupEditor": "none",
+    "security.workspace.trust.untrustedFiles": "open",
+    "editor.renderWhitespace": "none",
+    "chat.disableAIFeatures": true,
+    "json.schemaDownload.trustedDomains": {
+        "https://developer.microsoft.com/json-schemas/": true,
+        "https://json-schema.org/": true,
+        "https://json.schemastore.org/": true,
+        "https://raw.githubusercontent.com": true,
+        "https://raw.githubusercontent.com/devcontainers/spec/": true,
+        "https://raw.githubusercontent.com/microsoft/vscode/": true,
+        "https://schemastore.azurewebsites.net/": true,
+        "https://www.schemastore.org/": true
+    },
+    "telemetry.feedback.enabled": false,
+    "telemetry.telemetryLevel": "off",
+    "explorer.confirmDelete": false,
+    "workbench.colorTheme": "Catppuccin Macchiato",
+    "breadcrumbs.enabled": false,
+    "editor.minimap.enabled": false,
+    "editor.renderControlCharacters": false,
+    "editor.stickyScroll.enabled": false,
+    "workbench.editor.showTabs": "single",
+    "editor.tabSize": 2,
+    "java.test.config": {},
+    "workbench.layoutControl.enabled": false,
+    "workbench.browser.showInTitleBar": false,
+    "workbench.navigationControl.enabled": false,
+    "security.workspace.trust.enabled": false,
+    "terminal.integrated.suggest.enabled": false,
+    "update.mode": "none",
+    "explorer.confirmDragAndDrop": false,
+    "editor.fontLigatures": false,
+    "java.inlayHints.parameterNames.enabled": "none",
+    "window.commandCenter": false,
+    "workbench.activityBar.location": "hidden"
+}
